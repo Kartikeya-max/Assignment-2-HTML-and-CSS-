@@ -1,0 +1,210 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Roboto', Arial, sans-serif;
+  background-color: #f5f5f5;
+  color: #222222;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  margin: 0 0 12px;
+}
+
+/* ===== Header and Navigation Styles ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #0b4ba6;
+  color: #ffffff;
+  text-align: center;
+  padding: 14px 20px 10px;
+}
+
+.site-header h1 {
+  font-size: 1.6rem;
+  margin-bottom: 6px;
+}
+
+.navbar a {
+  color: #ffffff;
+  text-decoration: none;
+  padding: 6px 14px;
+  margin: 0 2px;
+  border-radius: 4px;
+  transition: background-color 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #ffffff;
+  color: #0b4ba6;
+}
+
+/* ===== Section Styles (Box Model) ===== */
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  text-align: center;
+  border-bottom: 1px solid #dddddd;
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section h2 {
+  font-size: 1.3rem;
+  color: #111111;
+}
+
+/* ===== About Section Styles ===== */
+.profile-img {
+  display: block;
+  width: 200px;
+  height: 200px;
+  margin: 10px auto 16px;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.about-text {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+/* ===== Skills Table Styles ===== */
+.skills-table {
+  width: 60%;
+  margin: 10px auto 0;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.skills-table th,
+.skills-table td {
+  border: 1px solid #0b4ba6;
+  padding: 10px 14px;
+  text-align: center;
+}
+
+.skills-table th {
+  background-color: #0b4ba6;
+  color: #ffffff;
+}
+
+.skills-table tbody tr:nth-child(even) {
+  background-color: #eef3fb;
+}
+
+.skills-table tbody tr:hover {
+  background-color: #dbe7f8;
+}
+
+/* ===== Project Card Styles ===== */
+.project-card {
+  width: 60%;
+  margin: 0 auto 16px;
+  padding: 18px;
+  background-color: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+.project-card h3 {
+  font-size: 1.05rem;
+  margin-bottom: 4px;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+/* ===== Contact Form Styles ===== */
+.contact-table {
+  width: 60%;
+  margin: 10px auto 18px;
+  border-collapse: collapse;
+  background-color: #ffffff;
+}
+
+.contact-table td {
+  border: 1px solid #b9cbe8;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+.contact-table td:first-child {
+  width: 28%;
+  font-weight: 500;
+}
+
+.contact-table input,
+.contact-table textarea {
+  width: 100%;
+  padding: 6px 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  border: 1px solid #b9cbe8;
+  border-radius: 4px;
+}
+
+.contact-table input:focus,
+.contact-table textarea:focus {
+  outline: 2px solid #0b4ba6;
+}
+
+/* ===== Button Styles ===== */
+.btn {
+  font-family: inherit;
+  font-size: 1rem;
+  background-color: #0b4ba6;
+  color: #ffffff;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #083a82;
+}
+
+/* ===== Back to Top (Fixed Position) ===== */
+.back-to-top {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 200;
+  background-color: #0b4ba6;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 4px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+  transition: background-color 0.3s ease;
+}
+
+.back-to-top:hover {
+  background-color: #083a82;
+}
+
+/* ===== Responsive Styles ===== */
+@media (max-width: 600px) {
+  .skills-table,
+  .project-card,
+  .contact-table {
+    width: 100%;
+  }
+}
